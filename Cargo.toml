@@ -1,0 +1,14 @@
+[package]
+name = "poker-simulator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+postflop-solver = { git = "https://github.com/b-inary/postflop-solver", default-features = false, features = ["rayon"] }
+bincode = "=2.0.0-rc.3"
+ratatui = "0.29"
+crossterm = "0.28"
+rusqlite = { version = "0.32", features = ["bundled"] }
+anyhow = "1"
+serde_json = "1"
+rand = "0.8"
